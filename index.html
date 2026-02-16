@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hey Debbie</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@1&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom right, #ffd6e8, #ffeef5);
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            background-color: white;
+            padding: 40px;
+            width: 400px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(255, 182, 193, 0.4);
+            text-align: center;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        h1 {
+            color: #ff4f81;
+            font-size: 36px;
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            color: #ff85a2;
+            font-weight: 300;
+            margin-top: 0;
+        }
+
+        .letter {
+            margin-top: 20px;
+            font-size: 16px;
+            color: #555;
+            line-height: 1.6;
+            display: none;
+        }
+
+        .bold {
+            font-weight: 600;
+            color: #ff4f81;
+        }
+
+        .cursive {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            color: #ff6f91;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            background-color: #ff6f91;
+            color: white;
+            cursor: pointer;
+            font-size: 14px;
+            transition: 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #ff4f81;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Hey Debbie</h1>
+    <h2>Hello there ☺️</h2>
+
+    <button onclick="showLetter()">Click Me</button>
+
+    <div class="letter" id="letter">
+        <p>
+            I just wanted to say that <span class="bold">I really enjoy talking to you</span>. 
+            You have this way of making simple moments feel a little more special.
+        </p>
+
+        <p>
+            Your smile, your energy, the way you laugh — it all kind of sticks with me 
+            in the best way. <span class="cursive">You’re genuinely one of my favorite people to talk to.</span>
+        </p>
+
+        <p>
+            I hope this made you smile.
+        </p>
+    </div>
+</div>
+
+<script>
+    function showLetter() {
+        document.getElementById("letter").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
